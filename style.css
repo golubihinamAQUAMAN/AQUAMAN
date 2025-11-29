@@ -1,0 +1,63 @@
+.shop {
+  display: flex;
+  flex-direction: row;
+}
+
+button {
+  background-color: rgb(179, 68, 230);
+  color: rgb(120, 230, 206);
+}
+
+header ul {
+  color: rgb(120, 207, 188);
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  marker: none;
+}
+
+.flex-center {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+body {
+  background-color: rgb(179, 68, 230);
+  color: rgb(120, 230, 206);
+}
+
+.registration{
+    width: 100%;
+    height: 107%;
+    background-color: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    .reg_itm{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    background-color: rgb(117, 231, 231);
+    padding: 20px 60px;
+    border-radius: 20px;
+    }
+}
+
+input {
+  border-radius: 20px;
+  height: 40px;
+}
+
+.Close {
+  position: absolute;
+  right: 5%;
+  top: 5%;
+  font-size: 30px;
+}

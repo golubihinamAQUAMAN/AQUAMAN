@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>Кликер</title>
+    </head>
+
+    <body class="flex-center">
+        <header>
+            <ul>
+                <div>
+                    <button onclick="reg()">Регестрация</button>
+                    <button onclick="Login()">Вход</button>
+                </div>
+            </ul>
+        </header>
+
+
+        <div class="registration">
+            <div class="reg_itm">
+                <input class="username" placeholder="Введите логин" type="text">
+                <input class="userpassword" placeholder="Введите пароль" type="password">
+                <input class="userPhone" placeholder="+7" type="tel">
+                <button onclick="regUser()">Зарегаться</button>
+            </div>
+            <span class="Close" onclick="Close()">✕</span>
+        </div>
+
+
+         <div class="registration">
+            <div class="log_itm">
+                <input class="username" placeholder="Введите логин" type="text">
+                <input class="userpassword" placeholder="Введите пароль" type="password">
+                <input class="userPhone" placeholder="+7" type="tel">
+                <button onclick="logUser()">Войти</button>
+            </div>
+            <span class="Close" onclick="Close()">✕</span>
+        </div>
+ 
+
+
+        <div class="six-shop">
+            <div onclick="ClickPowerUp()"><button>clic power</button><span id="ClickPower">100</span></div>
+            <div onclick="BuyDoubling()"><button>Doubling click</button><span id="Doubling">100</span></div>
+            <div onclick="Autopower()"><button>Auto power</button><span id="AutoPower">100</span></div>
+            <div onclick="BuyAutoClicker()"></div><button>autoclicker</button><span id="AutoClicker">10000</span></div>
+         </div>
+
+
+         <div class="title flex-center">
+            <h1>blog clicker</h1>
+            <h2>Счёт: <span id="count">0</span></h2>
+        </div>
+
+
+
+        <div class="clicker" onclick="GetCoin()">
+            <img src="https://androidmob.ru/uploads/posts/2024-06/vlogger-go-viral-clicker.webp" alt="BLOG">
+        </div>    
+
+
+
+        <script src=".script.js"></script>
+        <script src=".reg.js"></script>
+    </body>
+</html>
